@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Haven - Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Merriweather&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Book Gallery</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Our Collection</h2>
+
+    <section class="gallery">
+      <div class="book-card">
+        <img src="images/book 3.jpeg" alt="Book 3">
+        <h3>Adventures of the Ink Heart</h3>
+        <p>An epic tale of imagination and magic, bound in ink.</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="book-card">
+        <img src="images/book 4.jpeg" alt="Book 4">
+        <h3>The Lost Chapter</h3>
+        <p>A thrilling mystery hidden within forgotten pages.</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </section>
+
+<!-- Cart Control Buttons -->
+<section class="cart-controls">
+  <button id="view-cart">View Cart</button>
+  <button id="clear-cart">Clear Cart</button>
+  <button id="process-order">Process Order</button>
+</section>
+
+<!-- Cart Modal -->
+<div id="cart-modal" class="cart-modal">
+  <h3>Shopping Cart</h3>
+  <ul id="cart-items"></ul>
+</div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Book Haven</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
